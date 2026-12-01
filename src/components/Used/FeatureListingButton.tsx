@@ -16,7 +16,7 @@ export function FeatureListingButton({ listingId }: { listingId: string }) {
     const answer = (event: 'yes' | 'no') => { trackFeatureInterest(event, listingId); setStep('done'); };
     return (
       <div role="group" aria-label="Destacar mi aviso" className="text-xs text-gray-700 dark:text-gray-300 max-w-52 space-y-2">
-        <p>Estamos evaluando esta opción y aún no está disponible. No se cobra nada. ¿Te interesaría? Tu respuesta anónima nos ayuda a decidir.</p>
+        <p>Estamos evaluando esta opción y aún no está disponible. No se cobra nada. ¿Te interesaría? Tu respuesta queda asociada a tu cuenta (sin datos de contacto) y nos ayuda a decidir.</p>
         <div className="flex gap-2">
           <button ref={yesRef} type="button" onClick={() => answer('yes')} className="px-3 py-1.5 rounded-lg bg-blue-600 text-white font-semibold">Sí, me interesa</button>
           <button type="button" onClick={() => answer('no')} className="px-3 py-1.5 rounded-lg border border-gray-300 dark:border-gray-600 font-semibold">No, gracias</button>

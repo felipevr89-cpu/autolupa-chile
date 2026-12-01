@@ -34,6 +34,7 @@ No tratamos categorías especiales de datos (Art. 3 de la Ley 21.719): no pedimo
 3.3. **Seguridad y moderación:** revisar avisos, prevenir fraude y atender reportes de usuarios.
 3.4. **Legales:** conservar evidencia de aceptación de términos y de cumplimiento normativo aplicable.
 3.5. **Mejora del servicio:** estadísticas agregadas y anónimas de uso.
+3.6. **Interés en funciones futuras:** si tienes la analítica activada y respondes en "Mis anuncios" si te interesaría destacar un aviso, guardamos tu respuesta junto al identificador interno de tu cuenta y del aviso (sin correo ni otros datos de contacto), solo para decidir si ofrecemos esa opción. No se cobra nada.
 
 ## 4. BASE LEGAL
 El tratamiento se funda en alguna de las bases del Art. 13 de la Ley 21.719:

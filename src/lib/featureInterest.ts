@@ -5,22 +5,26 @@ export type FeatureInterestEvent = 'view' | 'click' | 'yes' | 'no';
 
 export const FEATURE_PRICE_LABEL = '$4.990 / 30 días';
 
-const seen = new Set<string>();
+const KEY_PREFIX = 'autolupa_feature_';
 
-// Con consentimiento de analítica; `view` se cuenta una vez por aviso y sesión de página. Nunca lanza.
-export async function trackFeatureInterest(event: FeatureInterestEvent, listingId: string): Promise<void> {
-  if (!supabase || !hasConsent('analytics')) return;
-  if (event === 'view') {
-    if (seen.has(listingId)) return;
-    seen.add(listingId);
-  }
+function alreadySent(key: string): boolean {
   try {
-    await supabase.rpc('register_feature_interest', { p_event: event, p_listing_id: listingId });
+    if (window.sessionStorage.getItem(key) === '1') return true;
+    window.sessionStorage.setItem(key, '1');
+    return false;
   } catch {
-    return;
+    return false; // el servidor igual deduplica
   }
 }
 
-export function resetFeatureInterestSeen() {
-  seen.clear();
+// Con consentimiento de analítica; view y click una vez por aviso y sesión (el servidor también deduplica). Nunca lanza.
+export async function trackFeatureInterest(event: FeatureInterestEvent, listingId: string): Promise<void> {
+  if (!supabase || !hasConsent('analytics')) return;
+  if ((event === 'view' || event === 'click') && alreadySent(`${KEY_PREFIX}${event}_${listingId}`)) return;
+  try {
+    const { error } = await supabase.rpc('register_feature_interest', { p_event: event, p_listing_id: listingId });
+    if (error) console.warn('register_feature_interest falló', error);
+  } catch (reason) {
+    console.warn('register_feature_interest falló', reason);
+  }
 }

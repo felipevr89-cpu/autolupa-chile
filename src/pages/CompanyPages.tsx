@@ -36,13 +36,12 @@ export function AboutPage() {
         <section className={card}>
           <h2 className={h2}>Cómo nos financiamos</h2>
           <p className={p}>
-            El uso base de AutoLupa es gratis. Nuestro modelo es freemium: los vendedores pueden destacar avisos y los
-            concesionarios pueden contratar espacios de publicidad. No cobramos comisión por la venta ni intermediamos
-            en el pago entre comprador y vendedor.
+            AutoLupa es gratis: publicar, buscar y contactar no cuesta nada. No cobramos comisión por la venta ni
+            intermediamos en el pago entre comprador y vendedor.
           </p>
           <p className={`${p} mt-3`}>
-            Los avisos destacados se identifican como publicidad o contenido patrocinado. La publicidad de terceros no
-            cambia el precio ni la posición de los resultados orgánicos.
+            Si algún día ofrecemos opciones adicionales, serán opcionales y lo avisaremos con claridad: publicar seguirá
+            siendo gratis.
           </p>
         </section>
 
@@ -190,10 +189,9 @@ export function HowItWorksPage() {
         </section>
 
         <section className={card}>
-          <h2 className={h2}>Monetización transparente</h2>
+          <h2 className={h2}>Publicar es gratis</h2>
           <p className={p}>
-            Publicar es gratis. Los destacados y los espacios de concesionarios son opcionales y se identifican como
-            publicidad. AutoLupa no cobra comisión por venta ni exige pagos para “reservar” un auto.
+            Publicar es gratis. AutoLupa no cobra comisión por venta ni exige pagos para “reservar” un auto.
           </p>
         </section>
 

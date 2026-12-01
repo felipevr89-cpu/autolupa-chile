@@ -184,7 +184,7 @@ Al usar AutoLupa Chile declaras haber leído y aceptado estos términos.
 2.1. AutoLupa es una plataforma informativa y de avisos para buscar, comparar y guardar vehículos del mercado chileno.
 2.2. Los precios y especificaciones del catálogo son referenciales y pueden variar según el concesionario.
 2.3. En la sección de autos usados, AutoLupa permite publicar avisos gratuitos y facilita el contacto directo entre compradores y vendedores.
-2.4. **No cobramos comisión** por los avisos básicos. El servicio no incluye pagos, custodia de fondos ni garantía sobre la operación.
+2.4. **No cobramos comisión** ni cobramos por publicar. El servicio no incluye pagos, custodia de fondos ni garantía sobre la operación.
 2.5. AutoLupa no realiza venta de vehículos ni asesoramiento financiero.
 
 ## 3. PUBLICACIÓN DE AVISOS
